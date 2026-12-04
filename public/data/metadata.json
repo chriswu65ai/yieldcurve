@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc": "2026-12-03T00:42:39.916Z",
+  "generatedAtUtc": "2026-12-04T03:20:31.640Z",
   "siteVersion": "1.0.0",
   "markets": [
     "us",
@@ -7,8 +7,8 @@
     "japan"
   ],
   "refreshStatus": {
-    "us": "stale",
-    "euro": "ok",
-    "japan": "stale"
+    "us": "ok",
+    "euro": "stale",
+    "japan": "ok"
   }
 }
