@@ -9,13 +9,13 @@
   "snapshots": [
     {
       "label": "Current",
-      "targetDate": "2026-12-21",
-      "actualDate": "2026-12-21",
+      "targetDate": "2026-12-22",
+      "actualDate": "2026-12-22",
       "points": [
         {
           "tenor": "1M",
           "months": 1,
-          "yieldBp": 431
+          "yieldBp": 434
         },
         {
           "tenor": "3M",
@@ -30,17 +30,17 @@
         {
           "tenor": "1Y",
           "months": 12,
-          "yieldBp": 476
+          "yieldBp": 474
         },
         {
           "tenor": "2Y",
           "months": 24,
-          "yieldBp": 486
+          "yieldBp": 485
         },
         {
           "tenor": "3Y",
           "months": 36,
-          "yieldBp": 486
+          "yieldBp": 485
         },
         {
           "tenor": "5Y",
@@ -50,7 +50,7 @@
         {
           "tenor": "7Y",
           "months": 84,
-          "yieldBp": 493
+          "yieldBp": 492
         },
         {
           "tenor": "10Y",
@@ -71,13 +71,13 @@
     },
     {
       "label": "1 week ago",
-      "targetDate": "2026-12-14",
-      "actualDate": "2026-12-14",
+      "targetDate": "2026-12-15",
+      "actualDate": "2026-12-15",
       "points": [
         {
           "tenor": "1M",
           "months": 1,
-          "yieldBp": 429
+          "yieldBp": 430
         },
         {
           "tenor": "3M",
@@ -92,37 +92,37 @@
         {
           "tenor": "1Y",
           "months": 12,
-          "yieldBp": 469
+          "yieldBp": 467
         },
         {
           "tenor": "2Y",
           "months": 24,
-          "yieldBp": 472
+          "yieldBp": 467
         },
         {
           "tenor": "3Y",
           "months": 36,
-          "yieldBp": 470
+          "yieldBp": 466
         },
         {
           "tenor": "5Y",
           "months": 60,
-          "yieldBp": 470
+          "yieldBp": 466
         },
         {
           "tenor": "7Y",
           "months": 84,
-          "yieldBp": 476
+          "yieldBp": 473
         },
         {
           "tenor": "10Y",
           "months": 120,
-          "yieldBp": 486
+          "yieldBp": 484
         },
         {
           "tenor": "20Y",
           "months": 240,
-          "yieldBp": 528
+          "yieldBp": 527
         },
         {
           "tenor": "30Y",
@@ -133,7 +133,7 @@
     },
     {
       "label": "1 month ago",
-      "targetDate": "2026-11-21",
+      "targetDate": "2026-11-22",
       "actualDate": "2026-11-20",
       "points": [
         {
@@ -195,18 +195,18 @@
     },
     {
       "label": "1 year ago",
-      "targetDate": "2025-12-21",
-      "actualDate": "2025-12-19",
+      "targetDate": "2025-12-22",
+      "actualDate": "2025-12-22",
       "points": [
         {
           "tenor": "1M",
           "months": 1,
-          "yieldBp": 371
+          "yieldBp": 372
         },
         {
           "tenor": "3M",
           "months": 3,
-          "yieldBp": 362
+          "yieldBp": 364
         },
         {
           "tenor": "6M",
@@ -216,42 +216,42 @@
         {
           "tenor": "1Y",
           "months": 12,
-          "yieldBp": 351
+          "yieldBp": 353
         },
         {
           "tenor": "2Y",
           "months": 24,
-          "yieldBp": 348
+          "yieldBp": 344
         },
         {
           "tenor": "3Y",
           "months": 36,
-          "yieldBp": 353
+          "yieldBp": 356
         },
         {
           "tenor": "5Y",
           "months": 60,
-          "yieldBp": 370
+          "yieldBp": 371
         },
         {
           "tenor": "7Y",
           "months": 84,
-          "yieldBp": 391
+          "yieldBp": 393
         },
         {
           "tenor": "10Y",
           "months": 120,
-          "yieldBp": 416
+          "yieldBp": 417
         },
         {
           "tenor": "20Y",
           "months": 240,
-          "yieldBp": 477
+          "yieldBp": 478
         },
         {
           "tenor": "30Y",
           "months": 360,
-          "yieldBp": 482
+          "yieldBp": 484
         }
       ]
     }
