@@ -9,6 +9,63 @@
   "snapshots": [
     {
       "label": "Current",
+      "targetDate": "2026-12-23",
+      "actualDate": "2026-12-23",
+      "points": [
+        {
+          "tenor": "3M",
+          "months": 3,
+          "yieldBp": 285
+        },
+        {
+          "tenor": "6M",
+          "months": 6,
+          "yieldBp": 297
+        },
+        {
+          "tenor": "1Y",
+          "months": 12,
+          "yieldBp": 309
+        },
+        {
+          "tenor": "2Y",
+          "months": 24,
+          "yieldBp": 318
+        },
+        {
+          "tenor": "3Y",
+          "months": 36,
+          "yieldBp": 324
+        },
+        {
+          "tenor": "5Y",
+          "months": 60,
+          "yieldBp": 341
+        },
+        {
+          "tenor": "7Y",
+          "months": 84,
+          "yieldBp": 360
+        },
+        {
+          "tenor": "10Y",
+          "months": 120,
+          "yieldBp": 384
+        },
+        {
+          "tenor": "20Y",
+          "months": 240,
+          "yieldBp": 424
+        },
+        {
+          "tenor": "30Y",
+          "months": 360,
+          "yieldBp": 431
+        }
+      ]
+    },
+    {
+      "label": "1 week ago",
       "targetDate": "2026-12-16",
       "actualDate": "2026-12-16",
       "points": [
@@ -65,138 +122,81 @@
       ]
     },
     {
-      "label": "1 week ago",
-      "targetDate": "2026-12-09",
-      "actualDate": "2026-12-09",
-      "points": [
-        {
-          "tenor": "3M",
-          "months": 3,
-          "yieldBp": 282
-        },
-        {
-          "tenor": "6M",
-          "months": 6,
-          "yieldBp": 293
-        },
-        {
-          "tenor": "1Y",
-          "months": 12,
-          "yieldBp": 304
-        },
-        {
-          "tenor": "2Y",
-          "months": 24,
-          "yieldBp": 312
-        },
-        {
-          "tenor": "3Y",
-          "months": 36,
-          "yieldBp": 318
-        },
-        {
-          "tenor": "5Y",
-          "months": 60,
-          "yieldBp": 334
-        },
-        {
-          "tenor": "7Y",
-          "months": 84,
-          "yieldBp": 352
-        },
-        {
-          "tenor": "10Y",
-          "months": 120,
-          "yieldBp": 375
-        },
-        {
-          "tenor": "20Y",
-          "months": 240,
-          "yieldBp": 412
-        },
-        {
-          "tenor": "30Y",
-          "months": 360,
-          "yieldBp": 418
-        }
-      ]
-    },
-    {
       "label": "1 month ago",
-      "targetDate": "2026-11-16",
-      "actualDate": "2026-11-16",
+      "targetDate": "2026-11-23",
+      "actualDate": "2026-11-23",
       "points": [
         {
           "tenor": "3M",
           "months": 3,
-          "yieldBp": 275
+          "yieldBp": 280
         },
         {
           "tenor": "6M",
           "months": 6,
-          "yieldBp": 293
+          "yieldBp": 292
         },
         {
           "tenor": "1Y",
           "months": 12,
-          "yieldBp": 312
+          "yieldBp": 307
         },
         {
           "tenor": "2Y",
           "months": 24,
-          "yieldBp": 327
+          "yieldBp": 321
         },
         {
           "tenor": "3Y",
           "months": 36,
-          "yieldBp": 335
+          "yieldBp": 329
         },
         {
           "tenor": "5Y",
           "months": 60,
-          "yieldBp": 354
+          "yieldBp": 347
         },
         {
           "tenor": "7Y",
           "months": 84,
-          "yieldBp": 373
+          "yieldBp": 365
         },
         {
           "tenor": "10Y",
           "months": 120,
-          "yieldBp": 396
+          "yieldBp": 388
         },
         {
           "tenor": "20Y",
           "months": 240,
-          "yieldBp": 431
+          "yieldBp": 422
         },
         {
           "tenor": "30Y",
           "months": 360,
-          "yieldBp": 434
+          "yieldBp": 426
         }
       ]
     },
     {
       "label": "1 year ago",
-      "targetDate": "2025-12-16",
-      "actualDate": "2025-12-16",
+      "targetDate": "2025-12-23",
+      "actualDate": "2025-12-23",
       "points": [
         {
           "tenor": "3M",
           "months": 3,
-          "yieldBp": 210
+          "yieldBp": 202
         },
         {
           "tenor": "6M",
           "months": 6,
-          "yieldBp": 211
+          "yieldBp": 203
         },
         {
           "tenor": "1Y",
           "months": 12,
-          "yieldBp": 213
+          "yieldBp": 207
         },
         {
           "tenor": "2Y",
@@ -206,32 +206,32 @@
         {
           "tenor": "3Y",
           "months": 36,
-          "yieldBp": 231
+          "yieldBp": 234
         },
         {
           "tenor": "5Y",
           "months": 60,
-          "yieldBp": 257
+          "yieldBp": 265
         },
         {
           "tenor": "7Y",
           "months": 84,
-          "yieldBp": 285
+          "yieldBp": 293
         },
         {
           "tenor": "10Y",
           "months": 120,
-          "yieldBp": 322
+          "yieldBp": 327
         },
         {
           "tenor": "20Y",
           "months": 240,
-          "yieldBp": 382
+          "yieldBp": 380
         },
         {
           "tenor": "30Y",
           "months": 360,
-          "yieldBp": 386
+          "yieldBp": 387
         }
       ]
     }
